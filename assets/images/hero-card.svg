@@ -1,0 +1,34 @@
+<svg width="720" height="860" viewBox="0 0 720 860" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="720" height="860" fill="#F6F6F0"/>
+  <rect x="30" y="30" width="660" height="510" rx="26" fill="url(#paint0_linear)"/>
+  <circle cx="522" cy="166" r="84" fill="#FFFFFF"/>
+  <g opacity="0.35">
+    <path d="M522 100C485.549 100 456 129.549 456 166C456 202.451 485.549 232 522 232C558.451 232 588 202.451 588 166C588 129.549 558.451 100 522 100Z" stroke="#C8CCD4"/>
+    <path d="M456 166H588" stroke="#C8CCD4"/>
+    <path d="M522 100V232" stroke="#C8CCD4"/>
+    <path d="M475 118C491 134 553 196 569 212" stroke="#C8CCD4"/>
+    <path d="M569 118C553 134 491 196 475 212" stroke="#C8CCD4"/>
+  </g>
+  <circle cx="247" cy="278" r="110" fill="#F7D5B2"/>
+  <path d="M170 257C192 238 217 228.5 245 228.5C273 228.5 299.5 238 322 257" stroke="#9A6E4F"
+    stroke-width="14" stroke-linecap="round"/>
+  <path d="M210 316C227 325.333 241.667 330 254 330C267.333 330 282.333 325.333 299 316" stroke="#14253F"
+    stroke-width="10" stroke-linecap="round"/>
+  <path d="M117 412C176.735 367.282 257.133 360.848 322.955 395.595C369.748 420.293 425.698 421.205 473.276 398.046L603 334V540H30L117 412Z"
+    fill="#3E8E8A"/>
+  <path d="M140 485C140 422.592 190.592 372 253 372H389C451.408 372 502 422.592 502 485V540H140V485Z"
+    fill="#14253F" fill-opacity="0.9"/>
+  <circle cx="118" cy="148" r="28" fill="#D5F255"/>
+  <circle cx="118" cy="148" r="17" fill="#12213A"/>
+  <rect x="42" y="571" width="636" height="249" rx="28" fill="#FFFFFF"/>
+  <text x="68" y="640" fill="#111827" font-family="Arial, sans-serif" font-size="52" font-weight="700">Savannah Carlson</text>
+  <text x="68" y="704" fill="#566172" font-family="Arial, sans-serif" font-size="34" font-weight="600">2-time Epson Tour winner</text>
+  <text x="68" y="752" fill="#566172" font-family="Arial, sans-serif" font-size="34" font-weight="600">2024 U.S. Women&apos;s Open player</text>
+  <text x="68" y="796" fill="#566172" font-family="Arial, sans-serif" font-size="28" font-weight="500">UC Riverside alum | Epson veteran since 2016</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="360" y1="30" x2="360" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1A5D88"/>
+      <stop offset="1" stop-color="#102540"/>
+    </linearGradient>
+  </defs>
+</svg>
